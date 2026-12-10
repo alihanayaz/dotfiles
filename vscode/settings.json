@@ -66,5 +66,10 @@
   },
   "[python]": {
     "editor.defaultFormatter": "ms-python.black-formatter"
-  }
+  },
+
+  // =========================
+  // Telemetry
+  // =========================
+  "telemetry.telemetryLevel": "off"
 }
