@@ -1,41 +1,35 @@
-# OS
+# macOS
 .DS_Store
-.DS_Store?
 ._*
-.Spotlight-V100
-.Trashes
 
-# Editors
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
-*.swp
+# Vim
 *.swo
+*.swp
 *~
 
-# Security
+# Secrets
+*.key
+*.pem
+.aws/
 .env
 .env.*
-.ssh/
+!.env.example
+.git-credentials
 .gnupg/
-.aws/
-*.pem
-*.key
 .netrc
-.config/git/credentials
+.ssh/
 
-# Logs
-*.log
+# Shell history
 .bash_history
 .zsh_history
 .zsh_sessions/
 
-# Caches
-__pycache__/
+# Logs and caches
+*.log
 *.pyc
 .cache/
+__pycache__/
 
-# Temporary
-*.tmp
+# Temporary files
 *.bak
+*.tmp
