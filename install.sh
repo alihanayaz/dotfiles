@@ -11,11 +11,26 @@ link_dotfile() {
   echo "$target_path -> $source_path"
 }
 
+if ! command -v brew >/dev/null 2>&1; then
+  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+  eval "$(/opt/homebrew/bin/brew shellenv)"
+fi
+
+brew bundle --file="$DOTFILES_DIR/Brewfile"
+
+if [[ ! -d "$HOME/.oh-my-zsh" ]]; then
+  RUNZSH=no KEEP_ZSHRC=yes sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+fi
+
 if [[ ! -d "$HOME/.zsh/pure" ]]; then
   git clone --depth 1 https://github.com/sindresorhus/pure.git "$HOME/.zsh/pure"
 fi
 
 mkdir -p "$HOME/.nvm"
+
+if [[ ! -d "$HOME/.nvm/versions/node" ]]; then
+  NVM_DIR="$HOME/.nvm" bash -c 'source "$(brew --prefix nvm)/nvm.sh" && nvm install --lts'
+fi
 
 link_dotfile ghostty/config              "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
 link_dotfile git/.gitconfig              "$HOME/.gitconfig"
