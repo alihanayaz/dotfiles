@@ -1,0 +1,9 @@
+anthropic.claude-code
+bradlc.vscode-tailwindcss
+charliermarsh.ruff
+esbenp.prettier-vscode
+golang.go
+miguelsolorio.symbols
+ms-python.black-formatter
+ms-python.python
+raunofreiberg.vesper
