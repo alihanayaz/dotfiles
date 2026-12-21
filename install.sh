@@ -35,7 +35,6 @@ fi
 link_dotfile ghostty/config              "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
 link_dotfile git/.gitconfig              "$HOME/.gitconfig"
 link_dotfile git/.gitignore_global       "$HOME/.gitignore_global"
-link_dotfile mos/com.caldis.Mos.plist    "$HOME/Library/Preferences/com.caldis.Mos.plist"
 link_dotfile skhd/.skhdrc                "$HOME/.skhdrc"
 link_dotfile tmux/.tmux.conf             "$HOME/.tmux.conf"
 link_dotfile vim/.vimrc                  "$HOME/.vimrc"
