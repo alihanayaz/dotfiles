@@ -1,7 +1,5 @@
 {
-  // =========================
   // Editor
-  // =========================
   "diffEditor.ignoreTrimWhitespace": false,
   "editor.cursorBlinking": "solid",
   "editor.cursorSmoothCaretAnimation": "on",
@@ -16,21 +14,30 @@
   "editor.minimap.showSlider": "always",
   "editor.smoothScrolling": true,
 
-  // =========================
   // Explorer
-  // =========================
   "explorer.confirmDelete": false,
   "explorer.confirmDragAndDrop": false,
 
-  // =========================
+  // Extensions
+  "extensions.ignoreRecommendations": true,
+
   // Files
-  // =========================
   "files.insertFinalNewline": true,
   "files.trimTrailingWhitespace": true,
 
-  // =========================
+  // Git
+  "git.blame.editorDecoration.enabled": true,
+  "git.confirmSync": false,
+  "git.defaultBranchName": "master",
+
+  // Telemetry
+  "telemetry.telemetryLevel": "off",
+
+  // Window
+  "window.nativeTabs": true,
+  "window.openFoldersInNewWindow": "on",
+
   // Workbench
-  // =========================
   "workbench.activityBar.location": "top",
   "workbench.colorTheme": "Vesper",
   "workbench.editor.enablePreview": false,
@@ -41,35 +48,11 @@
   "workbench.list.smoothScrolling": true,
   "workbench.startupEditor": "none",
 
-  // =========================
-  // Window
-  // =========================
-  "window.nativeTabs": true,
-  "window.openFoldersInNewWindow": "on",
-
-  // =========================
-  // Git
-  // =========================
-  "git.confirmSync": false,
-  "git.defaultBranchName": "master",
-
-  // =========================
-  // Extensions
-  // =========================
-  "extensions.ignoreRecommendations": true,
-
-  // =========================
-  // Language Specific
-  // =========================
+  // Languages
   "[go]": {
     "editor.defaultFormatter": "golang.go"
   },
   "[python]": {
     "editor.defaultFormatter": "ms-python.black-formatter"
-  },
-
-  // =========================
-  // Telemetry
-  // =========================
-  "telemetry.telemetryLevel": "off"
+  }
 }
