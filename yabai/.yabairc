@@ -3,11 +3,11 @@
 yabai -m config                                 \
     layout                       bsp            \
     window_placement             second_child   \
-    top_padding                  06             \
-    bottom_padding               06             \
-    left_padding                 06             \
-    right_padding                06             \
-    window_gap                   06             \
+    top_padding                  6              \
+    bottom_padding               6              \
+    left_padding                 6              \
+    right_padding                6              \
+    window_gap                   6              \
     mouse_follows_focus          off            \
     mouse_modifier               alt            \
     mouse_action1                move           \
