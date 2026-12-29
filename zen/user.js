@@ -1,0 +1,16 @@
+user_pref("browser.download.useDownloadDir", false);
+user_pref("browser.newtabpage.activity-stream.hideLogo", true);
+user_pref("browser.newtabpage.activity-stream.widgets.enabled", false);
+user_pref("browser.search.suggest.enabled", true);
+user_pref("browser.translations.automaticallyPopup", false);
+user_pref("browser.urlbar.trimURLs", false);
+user_pref("devtools.toolbox.host", "right");
+user_pref("extensions.formautofill.addresses.enabled", false);
+user_pref("extensions.formautofill.creditCards.enabled", false);
+user_pref("findbar.highlightAll", true);
+user_pref("media.videocontrols.picture-in-picture.video-toggle.enabled", false);
+user_pref("zen.library.hidden-tabs", "boosts,media,space-routing");
+user_pref("zen.tabs.select-recently-used-on-close", false);
+user_pref("zen.tabs.show-newtab-vertical", false);
+user_pref("zen.view.show-newtab-button-top", false);
+user_pref("zen.view.use-single-toolbar", false);

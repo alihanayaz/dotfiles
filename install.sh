@@ -27,6 +27,12 @@ link_dotfile yabai/.yabairc        "$HOME/.yabairc"
 link_dotfile zsh/.zprofile         "$HOME/.zprofile"
 link_dotfile zsh/.zshrc            "$HOME/.zshrc"
 
+for profile in "$HOME/Library/Application Support/zen/Profiles/"*"(release)"; do
+  if [[ -d "$profile" ]]; then
+    link_dotfile zen/user.js "$profile/user.js"
+  fi
+done
+
 if [[ ! -x /opt/homebrew/bin/brew ]]; then
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 fi
