@@ -15,6 +15,7 @@ My macOS setup.
 | `vim/`     | Vim config                         |
 | `vscode/`  | VS Code settings and extensions    |
 | `yabai/`   | yabai config                       |
+| `zen/`     | Zen settings and extensions        |
 | `zsh/`     | zsh config with oh-my-zsh and Pure |
 
 ## Install
@@ -29,6 +30,7 @@ My macOS setup.
    - [Ghostty](https://ghostty.org)
    - [OrbStack](https://orbstack.dev)
    - [Visual Studio Code](https://code.visualstudio.com)
+   - [Zen](https://zen-browser.app)
 
 3. Clone the repo and run the install script:
 
@@ -46,9 +48,11 @@ My macOS setup.
    skhd --restart-service
    ```
 
+6. Install the Zen extensions in `zen/extensions.txt`.
+
 ## What `install.sh` does
 
-1. Symlinks each config file into `$HOME`. Existing files are moved to `<name>.bak` first.
+1. Symlinks each config file into `$HOME`. Existing files are moved to `<name>.bak` first. The Zen settings are linked only if Zen has been opened once.
 2. Installs Homebrew and the packages in `Brewfile`.
 3. Installs oh-my-zsh, the latest Node.js LTS with nvm, and the latest Python with uv.
 4. Installs the VS Code extensions in `vscode/extensions.txt`, if VS Code is installed.
